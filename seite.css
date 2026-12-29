@@ -1,0 +1,13 @@
+/* Quickgolf: hell, klar, sportlich. Gilt für alle Seiten. */
+:root{color-scheme:light;--tief:#0c211a;--rasen:#0a7a4c;--papier:#f1f3f2;--weiss:#fff;--ball:#dcf23c;--text1:#0c1613;--leise:#4f5d57;--linie:#d9e0dc}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 1.125rem/1.6 var(--text);margin:0;color:var(--text1);background:var(--papier);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}a{color:var(--rasen);text-underline-offset:.18em}:focus-visible{outline:3px solid var(--rasen);outline-offset:3px;border-radius:6px}
+h1,h2,h3{margin:0;font-weight:700;letter-spacing:-.036em;line-height:1.05;text-wrap:balance}p{margin:0;text-wrap:pretty}
+.kopf{display:flex;align-items:center;gap:1.5rem;padding:1.1rem 0}.kopf a{color:inherit;text-decoration:none;padding:.6rem 0;font-size:1rem}.kopf a:first-child{display:flex;align-items:center;gap:.7rem;margin-right:auto;font-weight:700;font-size:1.2rem;letter-spacing:-.03em}.kopf img{width:38px;height:38px;border-radius:9px}
+.mitte{width:min(72rem,100% - 2.5rem);margin:0 auto}
+.fuss{display:flex;flex-wrap:wrap;gap:.2rem 1.6rem;border-top:1px solid var(--linie);padding:1.4rem 0 2.6rem}.fuss a{color:inherit;text-decoration:none;padding:.5rem 0;font-size:1rem}
+details{border-top:1px solid var(--linie)}details:last-of-type{border-bottom:1px solid var(--linie)}summary{position:relative;cursor:pointer;list-style:none;font-weight:600;font-size:1.16rem;line-height:1.4;padding:1.1rem 2.4rem 1.1rem 0}summary::-webkit-details-marker{display:none}summary::after{content:"+";position:absolute;right:.2rem;top:.66rem;font-size:1.7rem;font-weight:400;color:var(--rasen)}details[open] summary::after{content:"–"}details p{color:var(--leise);padding-bottom:1.3rem}
+/* Hilfe, Datenschutz, Impressum */
+.text{width:min(44rem,100% - 2.5rem);margin:0 auto}.text main{padding:clamp(1.6rem,6vw,3.4rem) 0 4rem}.text h1{font-size:clamp(2.5rem,8vw,3.9rem);margin-bottom:1.4rem}.text h2{font-size:clamp(1.45rem,4.4vw,1.75rem);margin:2.8rem 0 .6rem}.text main>p+p{margin-top:.9rem}.text .kurz{background:var(--weiss);border-radius:20px;padding:1.2rem 1.4rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
